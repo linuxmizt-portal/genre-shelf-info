@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Genre Shelf Manager · Last updated: 19 December 2026</p>
+<p>Genre Shelf Manager · Last updated: 24 December 2026</p>
 
 <p>Genre Shelf Manager ("the tool") is a private tool used only by the owner of the YouTube channel
 <a href="https://www.youtube.com/@genreshelf">Genre Shelf</a> to manage that channel's playlists.
@@ -18,21 +18,23 @@ The tool uses YouTube API Services.</p>
 <p>Only the channel owner signs in. The tool is not offered to other people, and it does not collect information about viewers, subscribers or any other users.</p>
 
 <h2>What the tool accesses</h2>
-<p>With the channel owner's consent (Google OAuth, scope <code>youtube.force-ssl</code>), the tool accesses the owner's own YouTube channel in order to:</p>
+<p>With the channel owner's consent (Google OAuth, scopes <code>youtube.force-ssl</code> and <code>yt-analytics.readonly</code>), the tool accesses the owner's own YouTube channel in order to:</p>
 <ul>
 <li>read the channel's ID and its playlists;</li>
 <li>create playlists, update their titles, descriptions and visibility;</li>
-<li>add videos to and remove videos from those playlists.</li>
+<li>add videos to and remove videos from those playlists;</li>
+<li>read the channel's subscriber count and aggregated YouTube Analytics numbers for those playlists (views, saves, watch time and traffic sources). These are totals and do not identify any viewer.</li>
 </ul>
 <p>It also reads public information about public videos (video ID, title, channel, publish date, duration, visibility) to decide which videos can be listed.</p>
 
 <h2>How the information is used</h2>
-<p>The information is used only to build and maintain the playlists of the Genre Shelf channel. It is not used for advertising, profiling or any other purpose.</p>
+<p>The information is used only to build and maintain the playlists of the Genre Shelf channel and to show the channel owner how they perform. It is not used for advertising, profiling or any other purpose.</p>
 
 <h2>What is stored and for how long</h2>
 <ul>
 <li>The authorization token is stored only on the channel owner's own computer, in a file readable only by the owner. It is not stored in any shared database or sent to anyone other than Google.</li>
 <li>Video IDs, playlist IDs and a record of the tool's own API calls are stored in the owner's private database.</li>
+<li>YouTube Analytics numbers are shown to the owner and are not saved in the tool's database.</li>
 <li>Data obtained through YouTube API Services (such as video titles) is refreshed or deleted within 30 days.</li>
 </ul>
 
@@ -54,7 +56,7 @@ After access is revoked the stored token stops working, and the owner deletes it
 <p>Through the About tab of the <a href="https://www.youtube.com/@genreshelf">Genre Shelf channel</a>.</p>
 
 <h2>한국어 요약</h2>
-<p>Genre Shelf Manager는 Genre Shelf 채널의 주인만 사용하는 재생목록 관리 도구이며 YouTube API 서비스를 사용합니다. 시청자와 구독자를 포함해 다른 사람의 정보는 수집하지 않습니다. 채널 주인의 동의를 받아 그 채널의 재생목록을 만들고 고치며 영상을 넣고 뺍니다. 인증 정보는 채널 주인의 컴퓨터에만 저장하고, YouTube API로 받은 자료는 30일 안에 갱신하거나 지웁니다. 어떤 정보도 제3자에게 제공하지 않습니다. 접근 권한은 Google 보안 설정 페이지에서 언제든 끊을 수 있습니다.</p>
+<p>Genre Shelf Manager는 Genre Shelf 채널의 주인만 사용하는 재생목록 관리 도구이며 YouTube API 서비스를 사용합니다. 시청자와 구독자를 포함해 다른 사람의 정보는 수집하지 않습니다. 채널 주인의 동의를 받아 그 채널의 재생목록을 만들고 고치며 영상을 넣고 뺍니다. 구독자 수와 재생목록의 조회, 저장, 시청 시간, 유입 경로를 합계로만 읽으며 도구의 데이터베이스에 저장하지 않습니다. 인증 정보는 채널 주인의 컴퓨터에만 저장하고, YouTube API로 받은 자료는 30일 안에 갱신하거나 지웁니다. 어떤 정보도 제3자에게 제공하지 않습니다. 접근 권한은 Google 보안 설정 페이지에서 언제든 끊을 수 있습니다.</p>
 
 <footer><p><a href="../index.html">Genre Shelf Manager</a></p></footer>
 </body>
